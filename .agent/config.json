@@ -1,0 +1,54 @@
+{
+  "id": "fc48da51-ad1c-4833-b792-704e14418b58",
+  "didIdentifier": "did:polygonid:polygon:amoy:2qYhfVbrWAiwaYnaNGVuvedJLXWe7FR3qDZm6Yz7hk",
+  "did": {
+    "id": "urn:8e993ace-f30f-42cb-9a73-2ce59d28e690",
+    "@context": [
+      "https://www.w3.org/2018/credentials/v1",
+      "https://schema.iden3.io/core/jsonld/iden3proofs.jsonld",
+      "https://schema.iden3.io/core/jsonld/auth.jsonld"
+    ],
+    "type": [
+      "VerifiableCredential",
+      "AuthBJJCredential"
+    ],
+    "credentialSubject": {
+      "x": "9361822757634298095343373173587680874349860092620767889183837377840463797941",
+      "y": "6662746629216341088339445080141985506267935347244666004062418574729167108337",
+      "type": "AuthBJJCredential"
+    },
+    "issuer": "did:polygonid:polygon:amoy:2qYhfVbrWAiwaYnaNGVuvedJLXWe7FR3qDZm6Yz7hk",
+    "credentialSchema": {
+      "id": "https://schema.iden3.io/core/json/auth.json",
+      "type": "JsonSchema2023"
+    },
+    "credentialStatus": {
+      "id": "https://rhs-staging.polygonid.me/node?state=e98d966b8cbdb84eb81331809e971532a34c49cc80666d3ff2103748f08d4718",
+      "type": "Iden3ReverseSparseMerkleTreeProof",
+      "revocationNonce": 0
+    },
+    "issuanceDate": "2026-02-22T00:00:02.086Z",
+    "proof": [
+      {
+        "issuerData": {
+          "id": "did:polygonid:polygon:amoy:2qYhfVbrWAiwaYnaNGVuvedJLXWe7FR3qDZm6Yz7hk",
+          "state": {
+            "rootOfRoots": "0000000000000000000000000000000000000000000000000000000000000000",
+            "revocationTreeRoot": "0000000000000000000000000000000000000000000000000000000000000000",
+            "claimsTreeRoot": "e160a01a03e33587aa15b2b6bf0593ba0c980d85e17f459435be4561ef085b0a",
+            "value": "e98d966b8cbdb84eb81331809e971532a34c49cc80666d3ff2103748f08d4718"
+          }
+        },
+        "type": "Iden3SparseMerkleTreeProof",
+        "coreClaim": "cca3371a6cb1b715004407e325bd993c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b5debc945294b0eedda76c8ba5c85c72bb485a1c31d80953258ce98a999ab214f1f8ad5a16a7c313bbe978d6315c2af7ccf5d470396769ea69778ec61ffbba0e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "mtp": {
+          "existence": true,
+          "siblings": []
+        }
+      }
+    ]
+  },
+  "name": "Zynd Alpha Trauma Agent",
+  "description": "Processes emergency telemetry and generates MIST report",
+  "seed": "WLmdpIsTiAGrC4oivhQ0foirntzG4ZYPWEkYvE84AmA="
+}
