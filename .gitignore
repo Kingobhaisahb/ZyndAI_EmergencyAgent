@@ -8,3 +8,4 @@ __pycache__/
 *.log
 *.env
 golden-hour-env/
+identity_credential.json
